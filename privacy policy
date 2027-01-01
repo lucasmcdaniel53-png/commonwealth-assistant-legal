@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Commonwealth Assistant</title>
+  <style>
+    body {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      background: #171b18;
+      color: #eeeeee;
+    }
+    h1, h2 { color: #8bc34a; }
+    a { color: #a5d66d; }
+  </style>
+</head>
+<body>
+<h1>Commonwealth Assistant Privacy Policy</h1>
+<p><strong>Effective Date:</strong> December 31, 2026</p>
+
+<h2>1. Introduction</h2>
+<p>Commonwealth Assistant is an independently created Discord bot providing Fallout 4 gameplay assistance, including quest guides, locations, builds, DLC information and official Creation Club content.</p>
+
+<h2>2. Information We Process</h2>
+<p>When you use the bot, it may process your Discord user ID, server ID, username, commands, command options and technical error information necessary to provide its services.</p>
+<p>The bot is intended to respond to commands and does not need to read unrelated private conversations.</p>
+
+<h2>3. How Information Is Used</h2>
+<ul>
+<li>Responding to user commands.</li>
+<li>Providing Fallout 4 information and assistance.</li>
+<li>Maintaining and troubleshooting the bot.</li>
+<li>Preventing abuse and maintaining service reliability.</li>
+</ul>
+
+<h2>4. Storage and Retention</h2>
+<p>Information may be processed temporarily or stored where necessary to operate the bot. Actual storage, retention periods and deletion procedures depend on the bot's implementation and hosting services. Contact the operator for details about stored information.</p>
+
+<h2>5. Third-Party Services</h2>
+<p>The bot operates through Discord and may use third-party hosting or technical services. Those services may process information under their own privacy policies.</p>
+<p><a href="https://discord.com/privacy">Discord Privacy Policy</a></p>
+
+<h2>6. Security</h2>
+<p>Reasonable measures are intended to protect information handled by the bot. No online service can guarantee absolute security.</p>
+
+<h2>7. Your Requests</h2>
+<p>For questions about personal information or requests concerning stored data, contact the bot operator using the details below.</p>
+
+<h2>8. Changes</h2>
+<p>This policy may be updated as Commonwealth Assistant develops. Updates will be reflected on this page.</p>
+
+<h2>9. Contact</h2>
+<p>Email: <strong>REPLACE_WITH_YOUR_CONTACT_EMAIL</strong></p>
+</body>
+</html>
