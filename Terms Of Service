@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service | Commonwealth Assistant</title>
+  <style>
+    body {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      background: #171b18;
+      color: #eeeeee;
+    }
+    h1, h2 { color: #8bc34a; }
+    a { color: #a5d66d; }
+  </style>
+</head>
+<body>
+<h1>Commonwealth Assistant Terms of Service</h1>
+<p><strong>Effective Date:</strong> December 31, 2026</p>
+
+<h2>1. Acceptance of Terms</h2>
+<p>By inviting or using Commonwealth Assistant, you agree to these Terms of Service. If you do not agree, do not use the bot.</p>
+
+<h2>2. Purpose</h2>
+<p>Commonwealth Assistant is an independent, community-created Discord bot providing Fallout 4 gameplay assistance, including:</p>
+<ul>
+<li>Base game and official DLC information.</li>
+<li>Official Bethesda Creation Club content.</li>
+<li>Quests, locations, characters and factions.</li>
+<li>Weapons, armor, builds and equipment.</li>
+<li>Crafting, settlements and gameplay guidance.</li>
+<li>Troubleshooting and platform-specific assistance.</li>
+</ul>
+
+<h2>3. Acceptable Use</h2>
+<p>You agree not to:</p>
+<ul>
+<li>Abuse, exploit or intentionally disrupt the bot.</li>
+<li>Attempt unauthorized access to its systems.</li>
+<li>Use the bot to harass or threaten others.</li>
+<li>Intentionally overload the service.</li>
+<li>Attempt to compromise private credentials or infrastructure.</li>
+<li>Use the bot for unlawful purposes.</li>
+</ul>
+
+<h2>4. Accuracy Disclaimer</h2>
+<p>We aim to provide accurate Fallout 4 information, but answers may occasionally be incomplete, outdated or incorrect. Game patches, platform differences and installed modifications may affect results. Information is provided for general assistance and is not guaranteed to work in every situation.</p>
+
+<h2>5. Spoilers</h2>
+<p>The bot may provide quest outcomes, character deaths, faction decisions and other story spoilers. Where possible, it will warn users before major story revelations.</p>
+
+<h2>6. Intellectual Property</h2>
+<p>Commonwealth Assistant is an independent fan project. Fallout, Fallout 4, Bethesda and related names, characters, artwork and trademarks belong to their respective owners.</p>
+<p>This bot is not affiliated with, endorsed by or sponsored by Bethesda Softworks or its parent companies.</p>
+
+<h2>7. Availability</h2>
+<p>Continuous availability is not guaranteed. Maintenance, technical problems, hosting issues or Discord outages may interrupt service. Features may change without prior notice.</p>
+
+<h2>8. Limitation of Liability</h2>
+<p>To the extent permitted by applicable law, the bot and its operators are not responsible for losses or damages resulting from use of the bot or reliance on its information. The service is provided on an "as is" and "as available" basis.</p>
+
+<h2>9. Changes to These Terms</h2>
+<p>These terms may be updated as the bot develops. Continued use after updates are published constitutes acceptance where permitted by law.</p>
+
+<h2>10. Termination</h2>
+<p>Access may be restricted or discontinued for abuse, violations of these terms or other operational reasons.</p>
+
+<h2>11. Contact</h2>
+<p>Email: <strong>REPLACE_WITH_YOUR_CONTACT_EMAIL</strong></p>
+</body>
+</html>
